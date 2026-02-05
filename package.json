@@ -63,6 +63,6 @@
   },
   "dependencies": {
     "@fortawesome/ember-fontawesome": "^0.2.1",
-    "eslint": "^6.8.0"
+    "eslint": "^9.26.0"
   }
 }
